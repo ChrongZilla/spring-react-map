@@ -157,9 +157,10 @@ class Search extends React.Component {
                 </div>
                 
                 <div id="pagination" className="pagination"></div>
-                <PlaceGrid 
+                <PlaceGrid
                     data={this.state.placeList}
-                    placeObj={this.state.placeObject}/>
+                    placeObj={this.state.placeObject}
+                    onAddFavorite={this.props.onAddFavorite}/>
             </div>
 		)
 	}
