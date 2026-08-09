@@ -160,6 +160,7 @@ class PlaceList extends React.Component {
 							<th>이름</th>
 							<th>전화번호</th>
 							<th></th>
+							<th></th>
 						</tr>
 					</thead>
 					<tbody>
@@ -171,11 +172,12 @@ class PlaceList extends React.Component {
 										<td>{data.place_name}</td>
 										<td>{data.phone}</td>
 										<td><button className="defaultBtn" onClick={(e) => this.handleBtnClick(data)}>More</button></td>
+										<td><button className="defaultBtn" onClick={(e) => this.props.onAddFavorite(data)}>즐겨찾기</button></td>
 									</tr>
 								)
 							})
 							:<tr>
-								<td colSpan="4">조회된 정보가 없습니다.</td>
+								<td colSpan="5">조회된 정보가 없습니다.</td>
 							</tr>
 						}
 					</tbody>
