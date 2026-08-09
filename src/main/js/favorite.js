@@ -33,7 +33,7 @@ class Favorites extends React.Component {
                                 </li>
                             )
                         })
-                        : <li className="nav-item">즐겨찾기한 장소가 없습니다.</li>
+                        : <li className="nav-item"><span className="nav-link">즐겨찾기한 장소가 없습니다.</span></li>
                     }
                 </ul>
             </div>

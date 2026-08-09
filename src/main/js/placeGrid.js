@@ -152,7 +152,7 @@ class PlaceList extends React.Component {
 					</table>
 					<div id="map" style={{width:"100%",height:'350px'}}></div>
 				</Modal>
-				<div style={{width:'750px'}}>
+				<div style={{width:'100%'}}>
 					<table>
 					<thead>
 						<tr>
@@ -172,7 +172,7 @@ class PlaceList extends React.Component {
 										<td>{data.place_name}</td>
 										<td>{data.phone}</td>
 										<td><button className="defaultBtn" onClick={(e) => this.handleBtnClick(data)}>More</button></td>
-										<td><button className="defaultBtn" onClick={(e) => this.props.onAddFavorite(data)}>즐겨찾기</button></td>
+										<td><button className="defaultBtn" style={{whiteSpace: 'nowrap'}} onClick={(e) => this.props.onAddFavorite(data)}>즐겨찾기</button></td>
 									</tr>
 								)
 							})
